@@ -12,15 +12,33 @@ https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/1_UNIX_2017a.
 
 . UNIXの階層型ディレクトリの構造を理解する。（テキスト p9-10 に該当）
 
-. 次のコマンドを理解する。テキストの該当ページを参照。可能であれば、自分のコンピュータ上で、コマンドを打って動作を確認する。
- 
+. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　
  - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を使うこと。
 
  - Windowsをお使いの場合は https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_windows.pdf[Windows UNIX環境構築ガイド] を参考のこと。
 
-```
-ls, cd, mkdir, pwd,
-```
++
+$ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します。 +
+返ってくる結果から、それぞれ何か行われているか考えてみてください。 
+
+----
+$ pwd
+
+$ ls
+
+$ ls -l
+
+$ cd /
+
+$ pwd
+
+$ cd ~
+
+$ pwd
+----
+ 
+
+
 
 
 ## Rに関する宿題
