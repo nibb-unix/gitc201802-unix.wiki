@@ -15,7 +15,7 @@ https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf[
 . UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　
  - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を使うこと。
 
- - Windowsをお使いの場合は https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_windows.pdf[Windows UNIX環境構築ガイド] を参考のこと。
+ - Windowsをお使いの場合は https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/unix_env_windows.pdf[Windows UNIX環境構築ガイド] を参考のこと。
 
 +
 $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します。 +
