@@ -65,7 +65,7 @@ R
 
 - [入門UNIXシェルプログラミング](http://www.sbcr.jp/products/4797321946.html)
     - 高度なシェルスクリプト作成を目指す方に
-- [Rによる統計解析](https://estore.ohmsha.co.jp/titles/978427406757P)
+- [Rによる統計解析](https://www.ohmsha.co.jp/book/9784274067570/)
     - インストールから実際の解析まで
 - [Rの基礎とプログラミング技法](https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
     - Rプログラミングの基礎からパッケージ作成法まで
