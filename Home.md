@@ -55,7 +55,7 @@ R
     - ショートリードのリファレンスデータへのマッピング
 - [samtools](http://samtools.sourceforge.net/)
     - マッピング結果ファイルの処理
-- [HTSeq](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
+- [HTSeq](http://htseq.readthedocs.io/en/release_0.9.1/)
     - マッピング結果を領域ごとにカウント
 - [Seqkit](https://github.com/shenwei356/seqkit)
     - 高速 FASTA/FASTQ 操作ツール
