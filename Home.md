@@ -43,33 +43,34 @@ PDF
 
 ## Web links
 R
-* [R home] (http://cran.r-project.org/)
- - R本家サイト
-* [R japanese Wiki] (http://www.okada.jp.org/RWiki/)
- - R日本語Wiki
-* [Try R] (http://tryr.codeschool.com/levels/1/challenges/3)
- - R自習サイト（予習におすすめ）
+- [R home](http://cran.r-project.org/)
+    - R本家サイト
+- [R japanese Wiki](http://www.okada.jp.org/RWiki/)
+    - R日本語Wiki
+- [Try R](http://tryr.codeschool.com/levels/1/challenges/3)
+    - R自習サイト（予習におすすめ）
 
 次世代シーケンサー解析コマンド
-* [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
- - ショートリードのリファレンスデータへのマッピング
-* [samtools] (http://samtools.sourceforge.net/)
- - マッピング結果ファイルの処理
-* [HTSeq] (http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
- - マッピング結果を領域ごとにカウント
-
+- [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+    - ショートリードのリファレンスデータへのマッピング
+- [samtools](http://samtools.sourceforge.net/)
+    - マッピング結果ファイルの処理
+- [HTSeq](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
+    - マッピング結果を領域ごとにカウント
+- [Seqkit](https://github.com/shenwei356/seqkit)
+    - 高速 FASTA/FASTQ 操作ツール
 ## 参考図書
 
 自習による発展学習の参考に。
 
-* [入門UNIXシェルプログラミング] (http://www.sbcr.jp/products/4797321946.html)
- - 高度なシェルスクリプト作成を目指す方に
-* [Rによる統計解析] (https://estore.ohmsha.co.jp/titles/978427406757P)
- - インストールから実際の解析まで
-* [Rの基礎とプログラミング技法] (https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
- - Rプログラミングの基礎からパッケージ作成法まで
-* [次世代シークエンサーＤＲＹ解析教本] (https://gakken-mesh.jp/book/detail/9784780909203.html)
- - Macを使った解析の基本、Mac購入から設定等の情報も
+- [入門UNIXシェルプログラミング](http://www.sbcr.jp/products/4797321946.html)
+    - 高度なシェルスクリプト作成を目指す方に
+- [Rによる統計解析](https://estore.ohmsha.co.jp/titles/978427406757P)
+    - インストールから実際の解析まで
+- [Rの基礎とプログラミング技法](https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
+    - Rプログラミングの基礎からパッケージ作成法まで
+- [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909203.html)
+    - Macを使った解析の基本、Mac購入から設定等の情報も
 
 ## よくある質問
 * [[FAQ|faq]]
@@ -78,4 +79,4 @@ R
 * [[正誤表|Errata]]
 
 ## アンケート
-* [受講後、アンケートにご協力ください]
+* [受講後、アンケートにご協力ください](https://goo.gl/forms/qdLBVbfeuG23sLUB3)
