@@ -45,7 +45,7 @@ PDF
 R
 - [R home](http://cran.r-project.org/)
     - R本家サイト
-- [R japanese Wiki](http://www.okada.jp.org/RWiki/)
+- [R japanese Wiki](http://www.okadajp.org/RWiki/)
     - R日本語Wiki
 - [Try R](http://tryr.codeschool.com/levels/1/challenges/3)
     - R自習サイト（予習におすすめ）
