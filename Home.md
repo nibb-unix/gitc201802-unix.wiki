@@ -28,7 +28,7 @@
 
 #### 2/23分
 * [NGS基本データフォーマット](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/4_format.pdf)
-* [クオリティコントロールNGS基本ツール](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/5_ngs.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/5_ngs.pdf)
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/6_text.pdf)
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/7_bias.pdf)
 
