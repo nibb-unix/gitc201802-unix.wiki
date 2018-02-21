@@ -22,6 +22,7 @@
 
 カラー版PDF
 #### 2/22分
+* [コース概要](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/0_overview.pdf)
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/1_unix.pdf)
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/2_editor.pdf)
 * [R入門](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/3_r.pdf)
