@@ -17,8 +17,6 @@
 [[program|program]] 
 
 ## 講義資料 
-##### (under construction...)
-
 
 カラー版PDF
 #### 2/22分
