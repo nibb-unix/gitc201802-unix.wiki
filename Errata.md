@@ -19,3 +19,8 @@
 ### 印刷教材　p47 「実習」
 - 誤： $ emacs test.txt
 - 正： $ emacs **text**.txt
+
+## R入門
+### 印刷教材 P67 「（参考）plotのオプション」 下から3行目
+- 誤： plot(par)
+- 正： help(par)
