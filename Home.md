@@ -54,7 +54,7 @@ R
 次世代シーケンサー解析コマンド
 - [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
     - ショートリードのリファレンスデータへのマッピング
-- [samtools](http://samtools.sourceforge.net/)
+- [samtools](http://www.htslib.org)
     - マッピング結果ファイルの処理
 - [HTSeq](http://htseq.readthedocs.io/en/release_0.9.1/)
     - マッピング結果を領域ごとにカウント
