@@ -18,4 +18,4 @@
 ## エディタとスクリプト
 ### 印刷教材　p47 「実習」
 - 誤： $ emacs test.txt
-- 正： $ emacs text.txt
+- 正： $ emacs **text**.txt
