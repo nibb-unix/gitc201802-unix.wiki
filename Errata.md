@@ -1,10 +1,21 @@
 ## UNIX 基礎
-### 印刷教材 p22「実習15」
-* copyfile => newfile
+### 印刷教材 p22 「実習15」
+ - 誤： copyfile
+ - 正： newfile
 
-### 印刷教材 p28「リダイレクションの例・出力」
-* 存在するファイルに追加書き（>>）
-$ grep GO 1433?_HUMAN.sprot >> GO.counts
+### 印刷教材 p28 「リダイレクションの例・出力」
+ - 誤： $ grep GO * 1433?_HUMAN.sprot >> GO.counts
+ - 正： $ grep GO 1433?_HUMAN.sprot >> GO.counts
 
-### 印刷教材 p31「実習22」
-* $ cp ~/data/1_unix/**bin**/testpg .
+### 印刷教材 p31 「実習22」
+- 誤：  $ cp ~/data/1_unix/sprot/testpg .
+- 正：  $ cp ~/data/1_unix/**bin**/testpg .
+
+### 印刷教材 p42 「実習28」
+- 誤：  $ ./configure --without-lzma --prefix=/Users/cproom
+- 正：  $ ./configure --without-lzma --prefix=/Users/nibb
+
+## エディタとスクリプト
+### 印刷教材　p47 「実習」
+- 誤： $ emacs test.txt
+- 正： $ emacs text.txt
