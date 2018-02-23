@@ -34,9 +34,6 @@
 
 ## クオリティコントロールとNGS基本ツール
 #### 印刷教材 p114「Seqkitコマンド例」
-- 誤： fastq/fastq
-- 正： fastq/fasta
-
 - 誤： fastqファイルからfastqファイルに変換する
 - 正： fastqファイルからfastaファイルに変換する
 
