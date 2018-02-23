@@ -41,4 +41,7 @@
 - 正： fastqファイルからfastaファイルに変換する
 
 - 誤： fastq/fastqファイルを複数のファイルに分割する
-- 正： fastq/fasta
+- 正： fastq/fastaファイルを複数のファイルに分割する
+
+- 誤： fastq/fastqファイルから一部のsamplingする
+- 正： fastq/fastaファイルから一部のsamplingする
